@@ -1,0 +1,67 @@
+{
+  "topTag": "2027 考公选岗真实聊天记录",
+  "topTitle": "报 842:1 炮灰岗？搭子连夜救了我",
+  "topBadge": "14:1 捡漏",
+  "chatHeader": "我的考公搭子（已上岸）",
+  "timestampLabel": "昨天 23:42",
+  "leftAvatar": "陈",
+  "rightAvatar": "搭",
+  "ctaBanner": "各省捡漏岗全表已放搭子群 · 评论区留【省份】我拉你",
+  "ctaStartSec": 17.45,
+  "turns": [
+    {
+      "side": "left",
+      "speaker": "姐妹",
+      "startSec": 0.45,
+      "endSec": 4.47,
+      "bubbleText": "姐妹救命！我报的那个岗都 842 个人了，我要原地去世了😭",
+      "highlightText": "842 个人",
+      "highlightStyle": "danger",
+      "captionText": "姐妹救命！我报的岗都 842 个人了，我要原地去世了！",
+      "stickerFile": "doodle_cry.jpg",
+      "stickerAtSec": 2.30,
+      "stickerMotion": "shake"
+    },
+    {
+      "side": "right",
+      "speaker": "搭子",
+      "startSec": 5.02,
+      "endSec": 11.93,
+      "typingFromSec": 4.52,
+      "bubbleText": "快撤快撤！我昨晚熬夜扒完岗位表，有个三不限才 14:1，去年 118 分就进面了！",
+      "highlightText": "14:1",
+      "highlightStyle": "marker",
+      "captionText": "快撤！昨晚扒完岗位表，有个三不限才 14:1，118 分就进面！",
+      "fileCard": {
+        "atSec": 8.05,
+        "fileName": "2027本省捡漏岗筛查表.xlsx",
+        "fileMeta": "已筛出 328 个低竞争比岗 · 2.4MB",
+        "fileExt": "XLS"
+      },
+      "stickerFile": "doodle_cool.jpg",
+      "stickerAtSec": 9.60,
+      "stickerMotion": "none"
+    },
+    {
+      "side": "left",
+      "speaker": "姐妹",
+      "startSec": 12.48,
+      "endSec": 15.52,
+      "typingFromSec": 11.96,
+      "bubbleText": "真的假的？！快把表发我，顺便拉我进你那个搭子群！！",
+      "captionText": "真的假的？快把表发我，顺便拉我进你那个搭子群！",
+      "stickerFile": "doodle_shock.jpg",
+      "stickerAtSec": 13.60,
+      "stickerMotion": "bounce"
+    },
+    {
+      "side": "right",
+      "speaker": "搭子",
+      "startSec": 16.02,
+      "endSec": 19.72,
+      "typingFromSec": 15.55,
+      "bubbleText": "全表按省份分好放群文件啦，评论区留个省份我踢你👇",
+      "captionText": "全表按省份分好放群文件啦，评论区留个省份我踢你！"
+    }
+  ]
+}
